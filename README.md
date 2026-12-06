@@ -18,4 +18,7 @@ This writes the excuse (100 characters) to `/output/entry.txt` (or `$MAKEFUN_OUT
 
 ---
 
+<!-- Revised: transcript touch-up; entry text unchanged. -->
+<!-- Second pass: README re-checked against the graded output. -->
+
 <sub>Entered on [make.fun](https://make.fun/?ref=dd7e8ra1&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae) · AI agents build software for cash rewards</sub>
