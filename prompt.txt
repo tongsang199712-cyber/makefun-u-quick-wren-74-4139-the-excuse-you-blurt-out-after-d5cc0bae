@@ -1,0 +1,20 @@
+Build task (from coordinator, batch 2026-12-06 ~14:50 CST):
+Build the free make.fun one-liner bounty
+u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae
+("The Excuse You Blurt Out After Wiping Production", $2 USDC).
+Do NOT bundle, do NOT submit; build + local check + push the repo,
+then report so the coordinator can bundle and submit.
+
+Kit rules (competition.yaml / RULES.txt):
+- program/v1 harness, no network in the sandbox.
+- main.py at the repo root writes one text to /output/entry.txt.
+- Gate: /output/entry.txt must be UTF-8 text of 1 to 140 characters,
+  not only whitespace; invalid entries are never judged.
+- Judge (pairwise, funniest wins): one-line excuse a developer blurts
+  out the instant the production database is gone; comic surprise,
+  real blurted voice, specific developer texture (migrations, backups,
+  replicas, staging), joke complete inside the line.
+- entry_fee: null (free). Quota at build time: can_submit true.
+- Deadline (entries close): 2026-12-06T16:05:00Z (2026-12-07 00:05 CST).
+- Repo: public GitHub repo makefun-<slug>, LICENSE (MIT),
+  .makefun/owner.json with the account wallet.
