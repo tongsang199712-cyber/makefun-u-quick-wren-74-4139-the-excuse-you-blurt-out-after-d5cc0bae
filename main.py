@@ -20,13 +20,17 @@ EXCUSE = (
 )
 
 
-def main() -> None:
+def validate_entry() -> None:
     if not 1 <= len(EXCUSE) <= 140:
         raise SystemExit("excuse must be 1-140 characters")
     if EXCUSE != EXCUSE.strip():
-        raise SystemExit("excuse must not be only whitespace")
+        raise SystemExit("excuse must not have leading or trailing whitespace")
     if "\n" in EXCUSE:
         raise SystemExit("excuse must be one line")
+
+
+def main() -> None:
+    validate_entry()
 
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
